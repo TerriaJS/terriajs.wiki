@@ -5,8 +5,8 @@
 To build TerriaJS, first pull it from GitHub, if you haven't already.  These steps only need to be done once, while the rest of the steps in this section can be repeated every time you pull.  If you want to contribute to National Map and do not yet have commit access to the main repo, you may want to [fork the repo](https://help.github.com/articles/fork-a-repo) using the GitHub UI, and then clone your fork instead of cloning the main repo.  
 
 ```
-git clone https://github.com/TerriaJS/TerriaJS.git
-cd TerriaJS
+git clone https://github.com/TerriaJS/terriajs.git
+cd terriajs
 ```
 
 Install NodeJS. On Ubuntu:
@@ -85,7 +85,7 @@ In the process above, the [terriajs-cesium package](https://www.npmjs.com/packag
 First, set up a Cesium dev environment on your system by following the [instructions](https://github.com/AnalyticalGraphicsInc/cesium/wiki/Contributor%27s-Guide).  Consider checking out TerriaJS/cesium instead of the official Cesium repository on GitHub.  Then, checkout an appropriate version of Cesium.  To use the exact version that Cesium is expecting (assuming you're working in the TerriaJS fork), do:
 
 ```bash
-cd TerriaJS
+cd terriajs
 grep terriajs-cesium package.json
 # will print something like: "terriajs-cesium": "0.0.6"
 cd ../Cesium
@@ -107,7 +107,7 @@ npm link
 Then, link the now global `terriajs-cesium` package into National Map:
 
 ```
-cd TerriaJS
+cd terriajs
 npm link terriajs-cesium
 ```
 
