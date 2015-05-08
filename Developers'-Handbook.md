@@ -1,5 +1,7 @@
 # TerriaJS Developers' Handbook
 
+> If you run into problems, don't forget to check [[Problems and Solutions]].
+
 ## Building
 
 To build TerriaJS, first pull it from GitHub, if you haven't already.  These steps only need to be done once, while the rest of the steps in this section can be repeated every time you pull.  If you want to contribute to National Map and do not yet have commit access to the main repo, you may want to [fork the repo](https://help.github.com/articles/fork-a-repo) using the GitHub UI, and then clone your fork instead of cloning the main repo.  
