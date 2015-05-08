@@ -1,2 +1,2 @@
-[[Developers' Handbook]]
-[[Problems and Solutions]]
+* [[Developers' Handbook]]
+* [[Problems and Solutions]]
