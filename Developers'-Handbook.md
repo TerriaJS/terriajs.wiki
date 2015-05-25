@@ -14,9 +14,7 @@ cd terriajs
 Install NodeJS. On Ubuntu:
 
 ```
-sudo apt-get install -y nodejs
-# The binary executable changed name from "node" to "nodejs", but some packages still expect "node"
-sudo ln -s /usr/bin/nodejs /usr/bin/node
+sudo apt-get install -y nodejs-legacy
 ```
 
 On Windows, download and install the MSI from the npm web site.  On Mac OS X, install it via Homebrew.
