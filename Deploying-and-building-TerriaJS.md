@@ -45,20 +45,24 @@ npm install
 #### Build TerriaJS itself
 
 ```
-gulp watch
+gulp
 ```
 
-TerriaJS will be rebuilt automatically as you update source files.  You can monitor the runtime output for errors in the build based on your changes.
 
 To start the TerriaJS node.js server, run:
 
 ```
-npm start
+npm start &
 ```
 
-You can access your TerriaJS instance at [[http://localhost:3001]] in a web browser.
+You can access your TerriaJS instance at [[http://localhost:3002]] in a web browser.
 
 The TerriaJS tests are at [[http://localhost:3002/SpecRunner.html]].
+
+To continuously rebuild when you make changes to the code:
+
+```gulp watch```
+
 
 ## Updating Build
 
