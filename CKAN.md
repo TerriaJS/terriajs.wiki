@@ -1,4 +1,4 @@
-CKAN is a data catalogue used by the Federal Government and several State Governments. Depending on its configuration, spatial files may be hosted directly (such as .geojson files), or it may contain links to WMS services.
+CKAN is data catalogue software used by the Australian Government (http://data.gov.au), many Australian State Governments (eg http://data.sa.gov.au), the US government (http://data.gov), the UK government (http://data.gov.uk) and many others. Depending on its configuration, spatial files may be hosted directly (such as .geojson files), or it may contain links to WMS services.
 
 CKAN does not have a simple filter for geospatial datasets, so the CKAN group type uses the CKAN API and several heuristics to attempt to locate them.
 
