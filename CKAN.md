@@ -4,5 +4,5 @@ CKAN does not have a simple filter for geospatial datasets, so the CKAN group ty
 
 You can make this easier by:
 
-- tagging all spatial CSV's `Aus-Geo-CSV`
+- tagging all spatial CSV's `csv-geo-au`
 - providing GeoJSON versions of all spatial files
