@@ -10,9 +10,7 @@ This is the current method to create a new set of boundaries not currently suppo
 
 4. Upload the shapefile (.shp, .shx, .dbf and .qix) into the appropriate directory. For National Map's server, this is `/mnt/data/region_map/shape_files/`.
 
-5. You may need to restart GeoServer here
-
-6. Create a style called `region_fid`. Paste the contents of [this Gist](https://gist.github.com/stevage/767779515f037e1d1427).
+5. Create a style called `region_fid`. Paste the contents of [this Gist](https://gist.github.com/stevage/767779515f037e1d1427).
 
 6. Under *Layers > Add a New Resource*, find the new shapefile name and click *Publish* 
 
