@@ -2,11 +2,15 @@
 
 This is the current method to create a new set of boundaries not currently supported by TerriaJS:
 
-1. Prepare the shapefiles. One shapefile should contain all the polygons. There should be a `FID` (case-sensitive) attribute, numbering each polygon starting from 0. If no FID attribute is present, use ogr2ogr to add it: 
+1. Prepare the shapefiles. 
 
-  `ogr2ogr -f "ESRI Shapefile" precincts-fid.shp precincts.shp -sql 'select FID,* from precincts'` 
+  * One shapefile should contain all the polygons. 
+  * There should be a `FID` (case-sensitive) attribute, numbering each polygon starting from 0. If no FID attribute is present, use ogr2ogr to add it: 
 
-  The projection should be EPSG:4326 (unprojected lat/long on WGS84).
+    `ogr2ogr -f "ESRI Shapefile" precincts-fid.shp precincts.shp -sql 'select FID,* from precincts'` 
+
+  * There should be an attribute containing the identifiers you wish to match against (eg, for postcode boundaries, a `postcode` attribute containing the 4 digit codes themselves).
+  * The projection should be EPSG:4326 (unprojected lat/long on WGS84).
 
 2. Install GeoServer. The instance used by National Map is on AWS, available at geoserver.nationalmap.nicta.com.au.
 
