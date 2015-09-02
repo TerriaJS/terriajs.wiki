@@ -2,7 +2,7 @@
 
 This is the current method to create a new set of boundaries not currently supported by TerriaJS:
 
-1. Prepare the shapefiles. 
+## Prepare the shapefiles. 
 
   * One shapefile should contain all the polygons. 
   * There should be a `FID` (case-sensitive) attribute, numbering each polygon starting from 0. If no FID attribute is present, use ogr2ogr to add it: 
@@ -11,6 +11,8 @@ This is the current method to create a new set of boundaries not currently suppo
 
   * There should be an attribute containing the identifiers you wish to match against (eg, for postcode boundaries, a `postcode` attribute containing the 4 digit codes themselves).
   * The projection should be EPSG:4326 (unprojected lat/long on WGS84).
+
+## Set up GeoServer
 
 2. Install GeoServer. The instance used by National Map is on AWS, available at geoserver.nationalmap.nicta.com.au.
 
@@ -27,4 +29,21 @@ This is the current method to create a new set of boundaries not currently suppo
   * Click "Compute from data" and "Compute from native bounds" to set the bounding box.
   * On the *Publishing* page, set `region_fid` as the *Default Style*
 
+## Configure the regions in your TerriaJS-based map
 
+Modify `wwwroot/data/regionMapping.json`. Add a section like this:
+
+        "SA4": {
+            "layerName":"region_map:FID_SA4_2011_AUST",
+            "server": "http://geoserver.nationalmap.nicta.com.au/region_map/ows",
+            "regionProp": "SA4_CODE11",
+            "aliases": ["sa4_code", "sa4_code", "sa4"],
+            "description": "Statistical Area Level 4"
+        },
+
+* `"SA4"`: this identifier does not serve any machine-readable purpose outside this file.
+* `layerName`: the WMS layer of your new regions, including the workspace.
+* `server`: the URL of your GeoServer, up to and including `/ows`.
+* `regionProp`: the name of the attribute containing region identifiers that will be matched against (case-sensitive)
+* `aliases`: alias of CSV column header names that will be recognised as matching this kind of feature. Must be lowercase.
+* `description`: May be used in GUI elements and error messages.
