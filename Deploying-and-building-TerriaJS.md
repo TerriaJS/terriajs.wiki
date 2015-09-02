@@ -73,6 +73,22 @@ To continuously rebuild when you make changes to the code:
 
 ```gulp watch```
 
+## Use your local modifications in your local TerriaJS-based map (`npm link`)
+
+Presumably you want to see the changes you make in a local copy of a TerriaJS-based map such as National Map.
+
+1. After completing the build process, run `npm link` in the TerriaJS directory (presumably called `terriajs`). This sets up a symlink in your global NPM directory. [More details](http://justjs.com/posts/npm-link-developing-your-own-npm-modules-without-tears) (including how to avoid needing sudo).
+2. In your map directory (eg, `nationalmap`), run `npm link terriajs`. This replaces the generic `node_modules/terriajs` with a symlink to that symlink.
+
+Summary:
+
+```
+cd terriajs
+npm link
+cd ../nationalmap
+npm link terriajs
+```
+
 
 ## Updating Build
 
