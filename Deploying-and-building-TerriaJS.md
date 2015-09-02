@@ -2,6 +2,16 @@
 
 > If you run into problems, don't forget to check [[Problems and Solutions]].
 
+This page explains how to deploy TerriaJS, which is the JavaScript library that powers sites like NationalMap. There are three reasons to do this:
+
+1. You are doing development on TerriaJS itself.
+2. You are working on a TerriaJS-based map, but have reached the limits of simple skinning and configuration, and now you need to make some code changes.
+3. You are an expert and are building a TerriaJS-based map from scratch.
+
+**If you just want to get your own TerriaJS-based map running on your own machine, stop now**. 
+
+Go and [deploy a copy of National Map](https://github.com/NICTA/nationalmap/wiki/Deploying-a-copy-of-National-Map) instead. That gives you all the scaffolding you need to run a TerriaJS-based map quickly and easily.
+
 ## Deploying TerriaJS
 
 Instructions are given for Ubuntu. Steps will be slightly different on other platforms.
