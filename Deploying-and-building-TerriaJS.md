@@ -89,6 +89,7 @@ cd ../nationalmap
 npm link terriajs
 ```
 
+Ensure that the version of TerriaJS is compatible with your TerriaJS-based map (look in `package.json`).
 
 ## Updating Build
 
