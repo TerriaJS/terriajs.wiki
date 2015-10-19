@@ -2,12 +2,16 @@
 
 This is the current method to create a new set of boundaries not currently supported by TerriaJS:
 
-## Prepare the shapefiles. 
+## Prepare the shapefiles
 
   * One shapefile should contain all the polygons. 
   * There should be a `FID` (case-sensitive) attribute, numbering each polygon starting from 0. If no FID attribute is present, use ogr2ogr to add it: 
 
     `ogr2ogr -f "ESRI Shapefile" precincts-fid.shp precincts.shp -sql 'select FID,* from precincts'` 
+
+    If you have several files to process, use a line like this:
+
+    `for i in GCCSA IARE ILOC IREG SOS SOSR SUA UCL; do ogr2ogr -f "ESRI Shapefile" ${i}_2011_AUST_fid.shp ${i}_2011_AUST.shp -sql 'select FID,* from '"${i}_2011_AUST"; done`
 
   * There should be an attribute containing the identifiers you wish to match against (eg, for postcode boundaries, a `postcode` attribute containing the 4 digit codes themselves).
   * The projection should be EPSG:4326 (unprojected lat/long on WGS84).
