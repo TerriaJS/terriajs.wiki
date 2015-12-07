@@ -21,9 +21,10 @@ Then, the parent window can send messages like this:
 
     <script type="text/javascript">
         window.addEventListener('message', function(e) {
-            if (e.source === document.getElementById('embeddedNationalMap').contentWindow && e.data === 'ready') {
+            var iframeWindow = document.getElementById('embeddedNationalMap').contentWindow;
+            if (e.source === iframeWindow && e.data === 'ready') {
                 // NationalMap is ready to receive messages!
-                document.getElementById('embeddedNationalMap').contentWindow.postMessage({
+                iframeWindow.postMessage({
                     initSources: [
                         {
                             initialCamera: {
