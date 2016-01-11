@@ -1,4 +1,4 @@
-Certain file formats that are not directly supported by TerriaJS can be converted using a server-side conversion service. In the future, this service may be separated from TerriaJS.
+Certain file formats that are not directly supported by TerriaJS can be converted using a server-side conversion service, implemented by [TerriaJS Server](https://github.com/TerriaJS/terriajs-server).
 
 Any [file format supported by the OGR suite](http://www.gdal.org/ogr_formats.html) (part of the GDAL spatial conversion library) is indirectly supported by first uploading it through an online conversion process. There are several limitations:
 
