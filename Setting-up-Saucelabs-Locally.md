@@ -3,6 +3,7 @@
 - Go to "My Account" in saucelabs (bottom left menu) and copy your access key (middle of the page roughly).
 - Set env variables for SAUCE_USERNAME and SAUCE_ACCESS_KEY using your OS's method for doing that (`export` in bash) with your sauce username and the access key you just copied.
 - Run `npm install -g karma-cli` Without this karma will sort-of work but give you confusing errors.
+- Run `npm start` in your `terriajs` dir in another terminal.
 - Run `karma start` from the TerriaJS directory.
 
 If you want to narrow down the browsers being run (i.e. only run IE9), you can remove them from `karma.config.js` under `browsers`.
