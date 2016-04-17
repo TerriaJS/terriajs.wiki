@@ -17,7 +17,7 @@ Then, the parent window can send messages like this:
 </head>
 
 <body>
-    <iframe id="embeddedNationalMap" src="http://nationalmap.research.nicta.com.au/kring" width="1024" height="768"></iframe>
+    <iframe id="embeddedNationalMap" src="http://nationalmap.gov.au" width="1024" height="768"></iframe>
 
     <script type="text/javascript">
         window.addEventListener('message', function(e) {
@@ -51,7 +51,7 @@ Then, the parent window can send messages like this:
                             ]
                         }
                     ]
-                }, 'http://nationalmap.research.nicta.com.au/kring');
+                }, 'http://nationalmap.gov.au');
             }
         });
     </script>
