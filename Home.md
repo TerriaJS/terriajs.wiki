@@ -1,6 +1,15 @@
-* [[Deploying and building TerriaJS]]
-* [[Problems and Solutions]]
-* [[Performance testing]]
-* [Generated JavaScript documentation](http://nationalmap.gov.au/build/TerriaJS/doc/)
-* [[Controlling TerriaJS in an iframe by posting it messages]]
-* [[Setting up SauceLabs Locally]]
+All the content in this wiki has now been moved into the TerriaJS repository itself:
+
+https://github.com/TerriaJS/terriajs/tree/master/Documentation
+
+This includes:
+
+* Deploying and building TerriaJS
+* Problems and solutions
+* Contributors guide
+* Developer's cookbook
+* Setting up a region mapping server
+* Setting up Saucelabs locally
+* Specific guides for WMS, CKAN, and GeoJSON.
+* Performance testing
+* Controlling TerriaJS through an iframe.
