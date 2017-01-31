@@ -1,6 +1,6 @@
 All the content in this wiki has now been moved into the TerriaJS repository itself:
 
-https://github.com/TerriaJS/terriajs/tree/master/Documentation
+https://github.com/TerriaJS/terriajs/tree/master/doc
 
 This includes:
 
