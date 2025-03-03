@@ -1,6 +1,6 @@
 All the content in this wiki has now been moved into the TerriaJS repository itself:
 
-https://github.com/TerriaJS/terriajs/tree/master/doc
+https://github.com/TerriaJS/terriajs/tree/main/doc
 
 This includes:
 
@@ -13,3 +13,5 @@ This includes:
 * Specific guides for WMS, CKAN, and GeoJSON.
 * Performance testing
 * Controlling TerriaJS through an iframe.
+
+You can access the deployed version of docs at https://docs.terria.io/guide/contributing/
