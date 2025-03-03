@@ -14,4 +14,4 @@ This includes:
 * Performance testing
 * Controlling TerriaJS through an iframe.
 
-You can access the deployed version of docs at https://docs.terria.io/guide/contributing/
+You can access the deployed version of docs at https://docs.terria.io
